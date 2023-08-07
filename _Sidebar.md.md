@@ -31,10 +31,6 @@
 * [Web Assembly][wasm]
 * [Profiler][profiler]
 
-
-
-
-
 [home]: https://github.com/ashod-apakian/aajs/wiki
 [handles]: https://github.com/ashod-apakian/aajs/wiki
 [debug]: https://github.com/ashod-apakian/aajs/wiki
