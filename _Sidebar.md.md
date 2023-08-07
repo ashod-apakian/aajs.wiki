@@ -1,8 +1,8 @@
 # My menu
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Handles][handles]
+* [Debugging][debug]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/ashod-apakian/aajs/wiki
+[handles]: https://github.com/ashod-apakian/aajs/wiki/handles
+[debug]: https://github.com/ashod-apakian/aajs/wiki/debug
