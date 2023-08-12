@@ -1,5 +1,6 @@
 # Menu
 * [Home][home]
+* [Installation][installation]
 * [Handles][handles]
 * [Debugging][debug]
 * [Promises][promises]
@@ -32,6 +33,7 @@
 * [Profiler][profiler]
 
 [home]: https://github.com/ashod-apakian/aajs/wiki
+[installation]: https://github.com/ashod-apakian/aajs/installation
 [handles]: https://github.com/ashod-apakian/aajs/wiki
 [debug]: https://github.com/ashod-apakian/aajs/wiki
 [promises]: https://github.com/ashod-apakian/aajs/wiki
