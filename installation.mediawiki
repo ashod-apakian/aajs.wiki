@@ -29,7 +29,7 @@ video  { overflow:hidden; }
 <script type='text/javascript' src='aa_js.js'></script>
 <script>
 document.open();
-document.write("<script type='text/javascript' src='aa_js_demo.js?"+Math.floor((Math.random()*10000)+1)+"'><\/script>");
+document.write("<script type='text/javascript' src='aajs_demo.js?"+Math.floor((Math.random()*10000)+1)+"'><\/script>");
 document.close();
 </script>
 </html>
