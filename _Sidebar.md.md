@@ -33,7 +33,7 @@
 * [Profiler][profiler]
 
 [home]: https://github.com/ashod-apakian/aajs/wiki
-[installation]: https://github.com/ashod-apakian/aajs/installation
+[installation]: https://github.com/ashod-apakian/aajs/wiki/installation
 [handles]: https://github.com/ashod-apakian/aajs/wiki
 [debug]: https://github.com/ashod-apakian/aajs/wiki
 [promises]: https://github.com/ashod-apakian/aajs/wiki
