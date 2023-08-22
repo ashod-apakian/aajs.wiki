@@ -10,7 +10,7 @@
 <head>
 <meta charset="UTF-8">
 <title>aa_Js demo</title>
-<meta     name="viewport"                content="width=device-width, initial-scale=1,viewport-fit=cover, user-scalable=no" />
+<meta     name="viewport"                content="width=device-width, initial-scale=1,viewport-fit=cover" />
 <meta http-equiv='cache-control'         content='no-cache, must-revalidate, post-check=0, pre-check=0' >
 <meta http-equiv='cache-control'         content='max-age=0'>
 <meta http-equiv='expires'               content='0'>
@@ -26,10 +26,11 @@ video  { overflow:hidden; }
 </style>
 </head>
 <body id="bodid"></body>
-<script type='text/javascript' src='aa_js.js'></script>
-<script>
+<script type='text/javascript'>
+var rnd=Math.floor((Math.random()*10000)+1);
 document.open();
-document.write("<script type='text/javascript' src='aajs_demo.js?"+Math.floor((Math.random()*10000)+1)+"'><\/script>");
+document.write("<script type='text/javascript' src='aajs.js?"+rnd+"'><\/script>");
+document.write("<script type='text/javascript' src='aajs_demo.js?"+rnd+"'><\/script>");
 document.close();
 </script>
 </html>
